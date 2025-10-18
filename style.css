@@ -1,0 +1,383 @@
+body{
+    margin: 0;                              /*убирает отступы от всех краев*/
+    background-image: url(https://altanschool.s3.eu-central-1.amazonaws.com/learns/1697021662483_headerpic.jpg); /*изображение фона*/
+    background-size: 100%;                  /*размер фона*/
+    background-position-y: -50px;           /*изображение чуть поднято наверх*/
+    background-attachment: fixed;           /*фиксация фона*/
+}
+
+header{
+    height: 100%;               /*высота*/
+    padding: 30px;          /*внутренний отступ*/
+    text-align: right;      /*текст выровнени влево*/
+    color: rgb(0, 0, 91); /*цвет текста*/
+    font-size: 25px;        /*размер текста*/
+}
+
+h1{
+    padding-top: 50px;  /*Дополнительный отступ заголовка*/
+    font-size: 80px;    /*размер заголовка*/
+    color:rgb(255, 255, 255);  /*цвет*/
+}
+
+main{
+    height: 1000px;   /*высота основной части*/
+    display: flex;
+}
+
+footer{
+    height: 100%;    /*высота*/
+    text-align: left;  /*текст выровннен влево*/
+    padding: 50px;   /*внутренний оступ*/
+    color: white;  /*цвет текста*/
+    font-size: 20px;  /*размер текста*/
+}
+
+.social{
+    list-style: none; /*убирает маркеры*/
+    display: flex; /*отображает в ряд*/
+    align-items: left; /*выравнивает иконки по центру внутри каждого пункта*/
+    justify-content: left; /*выравнивает все иконки по центру страницы*/
+    margin: 0;
+    padding: 0;
+}
+
+.social li {
+    padding-left: 10px;
+    padding-top: 20px;
+}
+
+.block1{
+    width: 25%;
+    height: 100%;
+    background-color: orange;
+    padding: 10px;
+    background: repeating-conic-gradient( rgb(161, 255, 183) 0%,  yellow 15%, rgb(165, 255, 247) 33% );
+}
+
+.block2{
+    width: 25%;
+    height: 100%;
+    background-color: rgb(129, 255, 95);
+    padding: 10px;
+    background: repeating-conic-gradient( rgb(255, 192, 192) 0%,  rgb(172, 165, 255) 15%, rgb(165, 255, 247) 33% );
+    
+}
+
+.block3{
+    width: 25%;
+    height: 100%;
+    background-color: rgb(179, 97, 255);
+    background: repeating-conic-gradient( red 0%,  yellow 15%, blue 33% );
+    padding: 10px;
+}
+
+.block4{
+    width: 25%;
+    height: 100%;
+    background-color: rgb(255, 17, 0);
+    padding: 10px;
+    background: repeating-conic-gradient( rgb(0, 255, 76) 0%,  rgb(0, 187, 255) 15%, blue 33% );
+}
+
+.block1 li{
+    background-color: rgb(149, 255, 144);
+    line-height: 2em;
+    margin-top: 10px;
+    border-radius: 1em;
+    width: 60%;
+    padding-left: 10px;
+    height: 50px;
+    list-style-type: circle;
+    list-style-position: inside;
+    list-style-type: "\2705";
+}
+
+.block1 li:hover{
+    background-color: rgb(155, 255, 247);
+    color: rgb(103, 103, 103);
+    list-style-type: "\1F44D";
+    width: 70%;
+    height: 70px;
+}
+
+.block2 li{
+    background-color: rgb(186, 254, 255);
+    line-height: 2em;
+    margin-top: 10px;
+    border-radius: 1em;
+    width: 60%;
+    padding-left: 10px;
+    height: 50px;
+    list-style-type: circle;
+    list-style-position: inside;
+    list-style-type: "🍕";
+}
+
+.block2 li:hover{
+    background-color: rgb(159, 255, 164);
+    color: rgb(3, 193, 47);
+    list-style-type: "🍣";
+    width: 70%;
+    height: 70px;
+}
+
+.block3 li{
+    background-color: rgb(68, 71, 212);
+    line-height: 2em;
+    margin-top: 10px;
+    border-radius: 1em;
+    width: 60%;
+    padding-left: 10px;
+    height: 50px;
+    list-style-position: inside;
+}
+
+.block3 li:hover{
+    background-color: rgb(228, 255, 190);
+    color: rgb(104, 198, 126);
+    width: 70%;
+    height: 70px;
+}
+
+.block4 li{
+    background-color: rgb(10, 255, 51);
+    line-height: 2em;
+    margin-top: 10px;
+    border-radius: 1em;
+    width: 60%;
+    padding-left: 10px;
+    height: 50px;
+    list-style-position: inside;
+}
+
+.block4 li:hover{
+    background-color: rgb(17, 0, 255);
+    color: rgb(108, 255, 142);
+    width: 70%;
+    height: 70px;
+}
+
+.nav{
+    position: sticky;
+    top: 0;
+}
+
+.nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(103, 225, 255);
+    font-size: 20px;
+    width: 100%;
+    border: 2px solid rgb(80, 170, 255);
+    text-align: center;
+    overflow: hidden;
+}
+    
+.nav a{
+    display: block;
+    text-decoration: none;
+    color: whitesmoke;
+    padding: 8px 16px ;
+    float:left;
+}
+
+.nav a:hover{
+    background-color: rgb(215, 248, 250);
+    color: rgb(99, 92, 92);
+}
+
+.block5{
+    width: 100%;
+    height: 300px;
+    padding: 50px;
+    background-color: rgb(185, 255, 254);
+}
+
+.btn1{
+    width: 300px;
+    height: 70px;
+    background-color: rgb(172, 172, 255);
+    padding: 15px 30px;
+    font-size: 30px;
+    text-align: left;
+    text-decoration: none;
+    border: 1px solid blue;
+    display: inline-block;
+    border-radius: 12px;
+    box-shadow: 0px 9px 18px black;
+    cursor: pointer;
+}
+
+.btn1:hover{
+    background-color: rgb(152, 159, 255);
+    color: black;
+    border: 2px solid black;
+    box-shadow: 0px 0px 0px black;
+}
+
+.b1{
+    width: 25%;
+    background-color: green;
+    
+}
+
+.animation{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    animation-name: Color;
+    animation-duration: 5s;
+    animation-timing-function: ease-out;
+    animation-delay: alternate;
+    animation-iteration-count: infinite;
+    animation-fill-mode: none;
+    animation-play-state: running;
+}
+
+@keyframes Color{
+   0% { background-color: red;}
+
+   25%{ background-color: yellow;}
+
+   50%{ background-color: green;}
+
+   75%{ background-color: blue;}
+
+   100%{ background-color: purple;}
+}
+
+.anim2{
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    animation-name: Size;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-delay: alternate;
+    animation-iteration-count: infinite;
+    animation-fill-mode: none;
+    animation-play-state: running;
+}
+
+@keyframes Size{
+    0% { width: 300px;}
+
+    25% { width: 400px;
+    height: 100px;
+    }
+
+    50% {width: 400px;
+    height: 500px;
+    }
+
+    75%{width: 300px;
+    height: 250px;
+    }
+
+    100%{width: 300px;
+        height: 200px;
+    }
+}
+
+.anim3{
+    width: 500px;
+    height: 500px;
+    background-color: brown;
+    animation-name: Border;
+    animation-duration: 7s;
+    animation-timing-function: ease-in-out;
+    animation-delay: alternate;
+    animation-iteration-count: infinite;
+    animation-fill-mode: none;
+    animation-play-state: running;
+}
+
+@keyframes Border{
+    0%{border-radius: 0px;}
+
+    25%{border-radius: 50px;}
+
+    50%{border-radius: 120px;}
+
+    75%{border-radius: 50px;}
+
+    100%{border-radius: 0px;}
+}
+
+.animation h1{
+    font-size: 30px;
+    text-align: left;
+    color: rgb(255, 255, 255);
+    animation-name: Move;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-delay: alternate;
+    animation-iteration-count: infinite;
+}
+
+@keyframes  Move{
+    from{
+        padding-left: 0%;
+    }
+
+    to{
+        padding-left: 100%;
+    }
+}
+
+.animation h2{
+    font-size: 30px;
+    text-align: right;
+    color: rgb(0, 0, 0);
+    animation-name: Font;
+    animation-duration: 9s;
+    animation-timing-function: linear;
+    animation-delay: alternate;
+    animation-iteration-count: infinite;   
+}
+
+@keyframes Font{
+    from{ font-size: 30px;}
+
+    to{ font-size: 90px;}
+}
+
+form{
+    width: 300px;
+    float: right;
+    display: flex;
+}
+
+input{
+    padding: 10px;
+    border: 1px;
+    font-size: 20px;
+    border-radius: 70px;
+}
+
+.search{
+    width: 100%;
+}
+
+.button{
+    width: 25%;
+    background-color: rgb(118, 118, 118);
+    color: aliceblue;
+    border-radius: 70px ;
+}
+
+.button:hover{
+    cursor: pointer;
+    background-color: rgb(160, 173, 173);
+    color: rgb(71, 71, 71);
+}
+
+.img_button{
+    height: 2em;
+    position: relative;
+}
+.img_button:hover{
+    cursor: pointer;
+}
